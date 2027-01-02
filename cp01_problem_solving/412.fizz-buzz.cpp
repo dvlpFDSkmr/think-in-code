@@ -1,5 +1,7 @@
 // https://leetcode.com/problems/fizz-buzz/
 
+#include <bits/stdc++.h>
+using namespace std;
 class Solution {
 public:
     vector<string> fizzBuzz(int n) {
